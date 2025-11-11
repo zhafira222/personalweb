@@ -28,7 +28,7 @@ function Aboutme() {
           {/* Right side - Image */}
           <div className="flex justify-center">
             <img
-              src="/photoprofile2.png"
+              src="/photoProfile2.png"
               alt="photo"
               className="rounded-2xl shadow-md max-w-sm md:max-w-full"
             />
